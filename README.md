@@ -2,7 +2,7 @@
 
 Companion exercises for the new course published on 2026-12-22. This is a clean start for the series; the earlier releases are not included.
 
-| Episode | Study guide | Exercise |
+| Episode | Study guide | Exercise or notes |
 | --- | --- | --- |
 | 01 — What to Learn First and How to Choose a Board | [Official tutorial](https://www.topeet.com/pages/linux-driver-development-01) | [Preparation worksheet and host-only checks](ep01/README.md) |
 | 02 — What Is a Linux Device Driver? | [Official tutorial](https://www.topeet.com/pages/linux-driver-development-02) | [Read-only interface inspection and unit tests](ep02/README.md) |
@@ -11,7 +11,8 @@ Companion exercises for the new course published on 2026-12-22. This is a clean 
 | 05 — Two Ways to Build a Linux Driver | [Official tutorial](https://www.topeet.com/pages/linux-driver-development-05) | [Build approaches](ep05/README.md) |
 | 06 — Read a Kernel Module Makefile | [Official tutorial](https://www.topeet.com/pages/linux-driver-development-06) | [Makefile example](ep06/README.md) |
 | 07 — Compile a Kernel Module for RK3568 | [Official tutorial](https://www.topeet.com/pages/linux-driver-development-07) | [RK3568 module build](ep07/README.md) |
+| 08 — ARCH and CROSS_COMPILE in the Kernel Makefile | [Official tutorial](https://www.topeet.com/pages/linux-driver-development-08) | [Makefile notes](ep08/README.md) |
 
-[Course directory](https://www.topeet.com/pages/linux-driver-development-learn) · [EP01 video](https://www.youtube.com/watch?v=f1dsmurabQY) · [EP02 video](https://www.youtube.com/watch?v=EBbZxiOITdI) · [EP03 video](https://www.youtube.com/watch?v=xt8NFVyO-_0) · [EP04 video](https://www.youtube.com/watch?v=LhpeYA_E5AM) · [EP05 video](https://www.youtube.com/watch?v=UXzVs1nssK0) · [EP06 video](https://www.youtube.com/watch?v=_NQlRCKkkmM) · [EP07 video](https://www.youtube.com/watch?v=t8sgzczZjVw)
+[Course directory](https://www.topeet.com/pages/linux-driver-development-learn) · [EP01 video](https://www.youtube.com/watch?v=f1dsmurabQY) · [EP02 video](https://www.youtube.com/watch?v=EBbZxiOITdI) · [EP03 video](https://www.youtube.com/watch?v=xt8NFVyO-_0) · [EP04 video](https://www.youtube.com/watch?v=LhpeYA_E5AM) · [EP05 video](https://www.youtube.com/watch?v=UXzVs1nssK0) · [EP06 video](https://www.youtube.com/watch?v=_NQlRCKkkmM) · [EP07 video](https://www.youtube.com/watch?v=t8sgzczZjVw) · [EP08 video](https://www.youtube.com/watch?v=AiNka3uji4s)
 
 The EP01–03 exercises are original supplementary practice, not vendor SDK files. Each exercise explains its test scope. No hardware validation is implied.
