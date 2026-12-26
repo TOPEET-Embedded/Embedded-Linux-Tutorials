@@ -1,6 +1,6 @@
 # EP11 — How to Use make menuconfig
 
-[Watch EP11 on YouTube](https://www.youtube.com/watch?v=6mi3vExu6fE) · [Course directory](https://www.topeet.com/pages/linux-driver-development-learn) · [Episode index](../README.md)
+[Watch EP11 on YouTube](https://www.youtube.com/watch?v=6mi3vExu6fE) · [Official tutorial](https://www.topeet.com/pages/linux-driver-development-11) · [Course directory](https://www.topeet.com/pages/linux-driver-development-learn) · [Episode index](../README.md)
 
 Why can one driver show an `M` while another only offers a check box? Look at the brackets around the selection. They tell you which choices the menu offers.
 
