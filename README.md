@@ -22,14 +22,7 @@ Laura and Roger explain how C and basic hardware knowledge help you get started,
 
 ## EP02 — Why Does Linux Need Device Drivers?
 
-[Watch EP02 on YouTube](https://youtu.be/UTUYw1855s0) · [EP02 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep02)
-
-Compare two separate bare-metal examples for the 8051 and STM32 with Linux driver frameworks. Follow the four layers in the lesson, then see how character, block and network devices differ. The iTOP-RK3568 Ethernet port illustrates how a network device sends and receives packets.
-
-- [00:00 What does a driver do?](https://youtu.be/UTUYw1855s0?t=0)
-- [00:25 Bare-metal examples](https://youtu.be/UTUYw1855s0?t=25)
-- [01:57 Linux driver frameworks](https://youtu.be/UTUYw1855s0?t=117)
-- [03:25 Three device groups](https://youtu.be/UTUYw1855s0?t=205)
+Revised edition in production.
 
 ## Earlier edition (archived)
 
