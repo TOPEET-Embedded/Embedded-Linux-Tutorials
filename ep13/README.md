@@ -1,5 +1,7 @@
 # EP13 — How Kconfig, .config and Makefile Work Together
 
+> **Earlier edition (archived).** The video linked below is unlisted. [Start the current course](../README.md#introduction--course-overview).
+
 [Watch EP13 on YouTube](https://www.youtube.com/watch?v=AYEVQ699NXI) · [Official tutorial](https://www.topeet.com/pages/linux-driver-development-13) · [Episode index](../README.md)
 
 If you save a new selection in `make menuconfig`, which file changes? In the kernel tree shown in this lesson, the answer is the hidden `.config` file at the top of the tree. The architecture's default configuration provides a starting point.
