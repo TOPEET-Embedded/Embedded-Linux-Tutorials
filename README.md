@@ -6,7 +6,9 @@
 
 Follow a request from an application to an LED to see how a Linux driver connects software and hardware. This introduction is separate from Episode 1. The course has 28 planned episodes.
 
-## EP01 — Can You Learn Linux Drivers Without Microcontroller Experience?
+<a name="ep01--can-you-learn-linux-drivers-without-microcontroller-experience"></a>
+
+## EP01 — What Skills Do You Need to Learn Embedded Linux Drivers?
 
 [Watch EP01 on YouTube](https://youtu.be/rbJWLq7jlA4) · [EP01 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep01)
 
