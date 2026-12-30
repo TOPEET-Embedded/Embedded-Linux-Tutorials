@@ -2,6 +2,12 @@
 
 Companion exercises for the new course published on 2026-12-22. This is a clean start for the series; the earlier releases are not included.
 
+## Introduction / Course Overview
+
+[Watch the introduction on YouTube](https://www.youtube.com/watch?v=dZ3wtPQ8-aA) · [English course directory](https://www.topeet.com/pages/linux-driver-development-learn)
+
+Follow a request from an application to an LED to see how a Linux driver connects software and hardware. This introduction is separate from Episode 1. The course has 28 planned episodes, with Episodes 1–13 already published.
+
 | Episode | Study guide | Exercise or notes |
 | --- | --- | --- |
 | 01 — What to Learn First and How to Choose a Board | [Official tutorial](https://www.topeet.com/pages/linux-driver-development-01) | [Preparation worksheet and host-only checks](ep01/README.md) |
