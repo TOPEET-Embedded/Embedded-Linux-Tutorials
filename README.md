@@ -1,12 +1,14 @@
 # TOPEET Embedded Linux Driver Development
 
-Companion exercises for the new course published on 2026-12-22. This is a clean start for the series; the earlier releases are not included.
-
 ## Introduction / Course Overview
 
-[Watch the introduction on YouTube](https://www.youtube.com/watch?v=dZ3wtPQ8-aA) · [English course directory](https://www.topeet.com/pages/linux-driver-development-learn)
+[Watch the introduction on YouTube](https://www.youtube.com/watch?v=dZ3wtPQ8-aA) · [Official playlist](https://www.youtube.com/playlist?list=PLRlhV8SeHHNM) · [English course directory](https://www.topeet.com/pages/linux-driver-development-learn)
 
-Follow a request from an application to an LED to see how a Linux driver connects software and hardware. This introduction is separate from Episode 1. The course has 28 planned episodes, with Episodes 1–13 already published.
+Follow a request from an application to an LED to see how a Linux driver connects software and hardware. This introduction is separate from Episode 1. The course has 28 planned episodes.
+
+## Earlier edition (archived)
+
+Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
 
 | Episode | Study guide | Exercise or notes |
 | --- | --- | --- |
