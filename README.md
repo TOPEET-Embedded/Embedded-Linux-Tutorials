@@ -6,6 +6,29 @@
 
 Follow a request from an application to an LED to see how a Linux driver connects software and hardware. This introduction is separate from Episode 1. The course has 28 planned episodes.
 
+## EP01 — Can You Learn Linux Drivers Without Microcontroller Experience?
+
+[Watch EP01 on YouTube](https://youtu.be/rbJWLq7jlA4) · [EP01 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep01)
+
+Laura and Roger explain how C and basic hardware knowledge help you get started, then compare the RK3568 and ULL boards in terms of budget and project needs.
+
+- [00:00 Getting started](https://youtu.be/rbJWLq7jlA4?t=0)
+- [00:19 Skills and study habits](https://youtu.be/rbJWLq7jlA4?t=19)
+- [01:50 Choosing a development board](https://youtu.be/rbJWLq7jlA4?t=110)
+- [04:12 Study plan](https://youtu.be/rbJWLq7jlA4?t=252)
+- [05:09 RK3568 and ULL](https://youtu.be/rbJWLq7jlA4?t=309)
+
+## EP02 — Why Does Linux Need Device Drivers?
+
+[Watch EP02 on YouTube](https://youtu.be/UTUYw1855s0) · [EP02 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep02)
+
+Compare two separate bare-metal examples for the 8051 and STM32 with Linux driver frameworks. Follow the four layers in the lesson, then see how character, block and network devices differ. The iTOP-RK3568 Ethernet port illustrates how a network device sends and receives packets.
+
+- [00:00 What does a driver do?](https://youtu.be/UTUYw1855s0?t=0)
+- [00:25 Bare-metal examples](https://youtu.be/UTUYw1855s0?t=25)
+- [01:57 Linux driver frameworks](https://youtu.be/UTUYw1855s0?t=117)
+- [03:25 Three device groups](https://youtu.be/UTUYw1855s0?t=205)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
