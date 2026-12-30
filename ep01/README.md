@@ -1,5 +1,7 @@
 # EP01 — Prepare for Linux driver development
 
+> **Earlier edition (archived).** The video linked below is unlisted. [Start the current course](../README.md#introduction--course-overview).
+
 [English study guide](https://www.topeet.com/pages/linux-driver-development-01) · [Video](https://www.youtube.com/watch?v=f1dsmurabQY)
 
 ## Exercise 1: Choose a board with evidence
