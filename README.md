@@ -31,6 +31,18 @@ Laura and Roger compare separate 8051 and STM32 bare-metal examples with Linux d
 - [01:57 Linux driver frameworks](https://youtu.be/70R-Qchrfgg?t=117)
 - [03:25 Three device groups](https://youtu.be/70R-Qchrfgg?t=205)
 
+## EP03 — Which Linux Kernel Source Should I Use for My Board?
+
+[Watch EP03 on YouTube](https://youtu.be/0qZ46KHXs8A) · [EP03 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep03)
+
+Laura and Roger trace how chip vendors and board makers adapt upstream Linux kernel source. They explain how to find the source that matches your board and where to look for driver code. The animated directory listing uses linux-5.10.122 as a classroom example. The lesson shows no live commands or board tests.
+
+- [00:00 Choosing the right kernel source](https://youtu.be/0qZ46KHXs8A?t=0)
+- [00:30 From chip vendor to board](https://youtu.be/0qZ46KHXs8A?t=30)
+- [01:07 Reading the source tree](https://youtu.be/0qZ46KHXs8A?t=67)
+- [01:42 A tour of 20 directories](https://youtu.be/0qZ46KHXs8A?t=102)
+- [03:32 Checking your board’s source](https://youtu.be/0qZ46KHXs8A?t=212)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
