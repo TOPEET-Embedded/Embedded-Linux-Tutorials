@@ -43,6 +43,24 @@ Laura and Roger trace how chip vendors and board makers adapt upstream Linux ker
 - [01:42 A tour of 20 directories](https://youtu.be/WNLuKliIWzU?t=102)
 - [03:32 Checking your board’s source](https://youtu.be/WNLuKliIWzU?t=212)
 
+## EP04 — No main()? How Does Linux Know What to Call?
+
+[Watch EP04 on YouTube](https://youtu.be/Dshcs1igmMg) · [EP04 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep04)
+
+In this illustrated editor walkthrough, we write `helloworld.c` and use `module_init` and `module_exit` to register our initialization and cleanup functions. We trace both callbacks and predict the two kernel log messages. We do not build, insert, remove or test the module on hardware here. We’ll build it in the next lesson.
+
+- [00:00 Write helloworld.c and trace both messages](https://youtu.be/Dshcs1igmMg?t=0)
+- [00:11 Create the folder and helloworld.c](https://youtu.be/Dshcs1igmMg?t=11)
+- [00:35 Include the headers and check the editor warning](https://youtu.be/Dshcs1igmMg?t=35)
+- [01:12 Write the initialization function](https://youtu.be/Dshcs1igmMg?t=72)
+- [01:29 Return zero and use printk](https://youtu.be/Dshcs1igmMg?t=89)
+- [01:52 Match module_init to its function](https://youtu.be/Dshcs1igmMg?t=112)
+- [02:10 Write and register the cleanup function](https://youtu.be/Dshcs1igmMg?t=130)
+- [02:44 License, parameters and optional metadata](https://youtu.be/Dshcs1igmMg?t=164)
+- [03:21 Read the full code and check your understanding](https://youtu.be/Dshcs1igmMg?t=201)
+- [04:05 Trace both callbacks](https://youtu.be/Dshcs1igmMg?t=245)
+- [04:20 Try it yourself](https://youtu.be/Dshcs1igmMg?t=260)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
