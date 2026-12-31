@@ -78,6 +78,24 @@ We use Hello World to compare building a driver into the kernel image with build
 - [02:33 Quick check](https://youtu.be/UflfgYHYSgo?t=153)
 - [02:55 Recap and next lesson](https://youtu.be/UflfgYHYSgo?t=175)
 
+## EP06 — Why Isn't Your C Driver a Kernel Module Yet?
+
+[Watch EP06 on YouTube](https://youtu.be/J_4utTidwfk) · [EP06 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep06)
+
+We read a reusable Makefile for an external kernel module. We trace how `obj-m` names the module target, how `KDIR` points to the prepared kernel tree and why a conditional assignment leaves an existing `PWD` unchanged. We walk through the build and clean recipes without running a build, loading a module or testing on a board.
+
+- [00:00 Why isn’t it a kernel module yet?](https://youtu.be/J_4utTidwfk?t=0)
+- [00:26 Read the reusable Makefile](https://youtu.be/J_4utTidwfk?t=26)
+- [00:52 The single-source build mechanism](https://youtu.be/J_4utTidwfk?t=52)
+- [01:09 obj-m and append assignment](https://youtu.be/J_4utTidwfk?t=69)
+- [01:34 KDIR and the prepared kernel tree](https://youtu.be/J_4utTidwfk?t=94)
+- [02:34 PWD is conditional](https://youtu.be/J_4utTidwfk?t=154)
+- [03:18 The build command in three pieces](https://youtu.be/J_4utTidwfk?t=198)
+- [04:48 Understand the clean recipe](https://youtu.be/J_4utTidwfk?t=288)
+- [05:21 Select build or clean](https://youtu.be/J_4utTidwfk?t=321)
+- [05:38 Final source and board change challenge](https://youtu.be/J_4utTidwfk?t=338)
+- [06:12 Next: RK3568 host-side build](https://youtu.be/J_4utTidwfk?t=372)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
