@@ -61,6 +61,23 @@ In this illustrated editor walkthrough, we write `helloworld.c` and use `module_
 - [04:05 Trace both callbacks](https://youtu.be/Dshcs1igmMg?t=245)
 - [04:20 Try it yourself](https://youtu.be/Dshcs1igmMg?t=260)
 
+## EP05 — Do You Have to Reflash the Entire Kernel?
+
+[Watch EP05 on YouTube](https://youtu.be/UflfgYHYSgo) · [EP05 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep05)
+
+We use Hello World to compare building a driver into the kernel image with building it as a separate `.ko` file. A compatible module can be loaded when the kernel supports modules (`CONFIG_MODULES=y`). Unloading also requires kernel support and a module that is no longer in use. We explain these choices without rebuilding or flashing the kernel, loading a module or testing on hardware.
+
+- [00:00 Choose the build path](https://youtu.be/UflfgYHYSgo?t=0)
+- [00:10 Three development contexts](https://youtu.be/UflfgYHYSgo?t=10)
+- [00:23 Kernel source tree](https://youtu.be/UflfgYHYSgo?t=23)
+- [00:36 Built-in driver](https://youtu.be/UflfgYHYSgo?t=36)
+- [01:04 Loadable kernel module](https://youtu.be/UflfgYHYSgo?t=64)
+- [01:21 Image size and startup work](https://youtu.be/UflfgYHYSgo?t=81)
+- [01:58 Separate .ko file](https://youtu.be/UflfgYHYSgo?t=118)
+- [02:12 Load and unload conditions](https://youtu.be/UflfgYHYSgo?t=132)
+- [02:33 Quick check](https://youtu.be/UflfgYHYSgo?t=153)
+- [02:55 Recap and next lesson](https://youtu.be/UflfgYHYSgo?t=175)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
