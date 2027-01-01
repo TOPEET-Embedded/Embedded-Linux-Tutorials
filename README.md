@@ -96,6 +96,25 @@ We read a reusable Makefile for an external kernel module. We trace how `obj-m` 
 - [05:38 Final source and board change challenge](https://youtu.be/J_4utTidwfk?t=338)
 - [06:12 Next: RK3568 host-side build](https://youtu.be/J_4utTidwfk?t=372)
 
+## EP07 — How to Build a Kernel Module for RK3568
+
+[Watch EP07 on YouTube](https://youtu.be/o11Aq-nw5Lk) · [EP07 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep07) · [Course playlist](https://www.youtube.com/playlist?list=PLRlhV8SeHHNM)
+
+We recreate our recorded Ubuntu 18.04 host session in English. We adapt the Makefile template to match `helloworld.c` with `obj-m += helloworld.o`. On our host, `KDIR` points to `/home/topeet/work/linux_rk/rk356x_linux/kernel`. Use the matching prepared kernel tree on your own system.
+
+We use one terminal to locate the toolchain. In the driver terminal, we run `export ARCH=arm64` and set `CROSS_COMPILE` with `export` before running `make`. Exports in one terminal do not update another open shell. Follow `CC`, `MODPOST` and `LD` to `helloworld.ko`, then compare the output of `ls` after `make clean` and after rebuilding with `make`. We stop at the host build without loading the module on the board or running a new hardware test.
+
+- [00:00 Can we build a real kernel module?](https://youtu.be/o11Aq-nw5Lk?t=0)
+- [00:29 Create and edit Makefile](https://youtu.be/o11Aq-nw5Lk?t=29)
+- [01:40 Match module object and source](https://youtu.be/o11Aq-nw5Lk?t=100)
+- [02:07 Find the real kernel build tree](https://youtu.be/o11Aq-nw5Lk?t=127)
+- [02:58 Set architecture and toolchain](https://youtu.be/o11Aq-nw5Lk?t=178)
+- [03:43 Which terminal gets export?](https://youtu.be/o11Aq-nw5Lk?t=223)
+- [05:01 Build: -C and M, CC, MODPOST, LD](https://youtu.be/o11Aq-nw5Lk?t=301)
+- [05:21 Check the actual .ko output](https://youtu.be/o11Aq-nw5Lk?t=321)
+- [05:36 Clean and rebuild](https://youtu.be/o11Aq-nw5Lk?t=336)
+- [06:11 Five-step review](https://youtu.be/o11Aq-nw5Lk?t=371)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
