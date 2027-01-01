@@ -115,6 +115,21 @@ We use one terminal to locate the toolchain. In the driver terminal, we run `exp
 - [05:36 Clean and rebuild](https://youtu.be/o11Aq-nw5Lk?t=336)
 - [06:11 Five-step review](https://youtu.be/o11Aq-nw5Lk?t=371)
 
+## EP08 — Why Can make Work Without Setting ARCH and CROSS_COMPILE?
+
+[Watch EP08 on YouTube](https://youtu.be/92NW_Y2o6sg) · [EP08 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep08)
+
+In EP07 we exported `ARCH` and `CROSS_COMPILE`. When can we skip that step? In the kernel’s top-level Makefile, `?=` assigns a value only if the variable is undefined. An empty value still counts as defined.
+
+The historical 4412 example supplies a default toolchain prefix for `arm`. The second example leaves the board model unspecified and selects a prefix according to whether `ARCH` is `arm` or `arm64`. For `arm64`, a wildcard check must find a matching toolchain directory before the corresponding conditional assignment can take effect. Check that the architecture matches your target and that the `CROSS_COMPILE` prefix identifies the tools you installed. We read the Makefiles without compiling or loading a module or testing on a board.
+
+- [00:00 Why make can work](https://youtu.be/92NW_Y2o6sg?t=0)
+- [00:35 Kernel tree and top-level Makefile](https://youtu.be/92NW_Y2o6sg?t=35)
+- [01:14 Conditional assignment and 4412 example](https://youtu.be/92NW_Y2o6sg?t=74)
+- [02:32 Architecture and toolchain branches](https://youtu.be/92NW_Y2o6sg?t=152)
+- [03:12 Choose suitable values](https://youtu.be/92NW_Y2o6sg?t=192)
+- [03:49 Quick check and recap](https://youtu.be/92NW_Y2o6sg?t=229)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
