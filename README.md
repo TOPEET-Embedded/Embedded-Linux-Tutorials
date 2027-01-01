@@ -152,6 +152,32 @@ We walk through these examples without running the commands, compiling or loadin
 - [04:34 Review the command choices](https://youtu.be/TkvDl7rcVvM?t=274)
 - [04:56 Next: real module operations](https://youtu.be/TkvDl7rcVvM?t=296)
 
+## EP10 — How Do You Know Your Linux Kernel Module Really Loaded?
+
+[Watch EP10 on YouTube](https://youtu.be/sRD4VRU4uNo) · [EP10 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep10)
+
+**RK3568 board.** We follow the recorded Buildroot serial console with a known-safe teaching module built for the board’s running kernel and architecture. After `insmod helloworld.ko`, `lsmod` lists `helloworld` with size `16384` and a use count of `0`. A zero count does not mean the module is absent. We confirm its state is `Live` in `/proc/modules`.
+
+The recorded board accepts `rmmod helloworld.ko`. We see `kernel bye` and an empty module list. For reference, standard kmod uses the module name here, as in `rmmod helloworld`.
+
+**Ubuntu host.** We inspect the compiled file with `modinfo`. It reports version `V1.0`, author `fashi`, license `GPL` and vermagic `4.19.206 SMP mod_unload aarch64`. These fields describe the file. Only the board’s runtime checks tell us whether the module is loaded there.
+
+- [00:00 Three clues of real loading](https://youtu.be/sRD4VRU4uNo?t=0)
+- [00:18 Prepare an RK3568 lab](https://youtu.be/sRD4VRU4uNo?t=18)
+- [00:39 Find and transfer the compiled module](https://youtu.be/sRD4VRU4uNo?t=39)
+- [01:02 Recognize the board serial prompt](https://youtu.be/sRD4VRU4uNo?t=62)
+- [01:19 Insert the kernel module](https://youtu.be/sRD4VRU4uNo?t=79)
+- [01:39 Follow module_init and printk](https://youtu.be/sRD4VRU4uNo?t=99)
+- [02:02 Verify with lsmod](https://youtu.be/sRD4VRU4uNo?t=122)
+- [02:19 Read /proc/modules](https://youtu.be/sRD4VRU4uNo?t=139)
+- [02:39 Predict removal](https://youtu.be/sRD4VRU4uNo?t=159)
+- [02:58 Follow module_exit](https://youtu.be/sRD4VRU4uNo?t=178)
+- [03:14 Verify removal](https://youtu.be/sRD4VRU4uNo?t=194)
+- [03:29 Inspect metadata on the Ubuntu host](https://youtu.be/sRD4VRU4uNo?t=209)
+- [03:48 Read module information](https://youtu.be/sRD4VRU4uNo?t=228)
+- [04:09 Match the running kernel](https://youtu.be/sRD4VRU4uNo?t=249)
+- [04:29 Practice checklist](https://youtu.be/sRD4VRU4uNo?t=269)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
