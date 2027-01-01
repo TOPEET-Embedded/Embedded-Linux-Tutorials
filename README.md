@@ -180,6 +180,25 @@ The recorded board accepts `rmmod helloworld.ko`. We see `kernel bye` and an emp
 - [04:09 Match the running kernel](https://youtu.be/sRD4VRU4uNo?t=249)
 - [04:29 Practice checklist](https://youtu.be/sRD4VRU4uNo?t=269)
 
+## EP11 — Built-in or Module? How to Read make menuconfig
+
+[Watch EP11 on YouTube](https://youtu.be/elIFGvmAyUQ) · [EP11 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep11)
+
+We choose the target `ARCH`, check the kernel source root and walk through three reasons the menu might not open. Moving the highlight leaves the setting unchanged. Press Space to cycle through available states or Enter to edit a value.
+
+In our driver example, `<M>` selects a separate module, `<*>` selects a built-in driver and `< >` leaves it out. The module option requires module support and compatible dependencies. We use illustrated menus only. We do not build a kernel, load a driver or test a board in this lesson.
+
+- [00:00 Built-in or module?](https://youtu.be/elIFGvmAyUQ?t=0)
+- [00:20 The menu](https://youtu.be/elIFGvmAyUQ?t=20)
+- [00:36 Target ARCH](https://youtu.be/elIFGvmAyUQ?t=36)
+- [01:07 Source root](https://youtu.be/elIFGvmAyUQ?t=67)
+- [01:18 Three errors](https://youtu.be/elIFGvmAyUQ?t=78)
+- [02:07 Navigation](https://youtu.be/elIFGvmAyUQ?t=127)
+- [02:32 State marks](https://youtu.be/elIFGvmAyUQ?t=152)
+- [02:57 Brackets](https://youtu.be/elIFGvmAyUQ?t=177)
+- [03:51 Value entries](https://youtu.be/elIFGvmAyUQ?t=231)
+- [04:03 Recap](https://youtu.be/elIFGvmAyUQ?t=243)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
