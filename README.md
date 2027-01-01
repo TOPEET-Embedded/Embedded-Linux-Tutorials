@@ -199,6 +199,25 @@ In our driver example, `<M>` selects a separate module, `<*>` selects a built-in
 - [03:51 Value entries](https://youtu.be/elIFGvmAyUQ?t=231)
 - [04:03 Recap](https://youtu.be/elIFGvmAyUQ?t=243)
 
+## EP12 — Will My Changes Stick? menuconfig on RK3568
+
+[Watch EP12 on YouTube](https://youtu.be/6qQXO2MUTBo) · [EP12 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep12)
+
+On an Ubuntu host, we locate the RK3568 kernel source, set `ARCH=arm64` and open `menuconfig`. We search for `led`, compare Boolean and tristate options and follow the SCMI example. The lesson combines recorded host commands with illustrated menus.
+
+We highlight **Save** without activating it, then choose **No** on exit. The terminal confirms that the configuration changes were **not saved**. We do not build the kernel or test it on the board.
+
+- [00:00 Will my changes stick?](https://youtu.be/6qQXO2MUTBo?t=0)
+- [00:12 Kernel source and target](https://youtu.be/6qQXO2MUTBo?t=12)
+- [00:47 ARCH and menuconfig](https://youtu.be/6qQXO2MUTBo?t=47)
+- [01:36 Menu navigation](https://youtu.be/6qQXO2MUTBo?t=96)
+- [01:53 Search for led](https://youtu.be/6qQXO2MUTBo?t=113)
+- [02:19 Boolean options](https://youtu.be/6qQXO2MUTBo?t=139)
+- [02:58 Submenus and input fields](https://youtu.be/6qQXO2MUTBo?t=178)
+- [03:38 SCMI tristate cycle](https://youtu.be/6qQXO2MUTBo?t=218)
+- [04:21 Save or exit without saving](https://youtu.be/6qQXO2MUTBo?t=261)
+- [04:59 Review and practice](https://youtu.be/6qQXO2MUTBo?t=299)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
