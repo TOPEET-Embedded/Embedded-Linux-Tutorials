@@ -160,7 +160,7 @@ We walk through these examples without running the commands, compiling or loadin
 
 **RK3568 board.** We follow the recorded Buildroot serial console with a known-safe teaching module built for the board’s running kernel and architecture. After `insmod helloworld.ko`, `lsmod` lists `helloworld` with size `16384` and a use count of `0`. A zero count does not mean the module is absent. We confirm its state is `Live` in `/proc/modules`.
 
-The recorded board accepts `rmmod helloworld.ko`. We see `kernel bye` and an empty module list. For reference, standard kmod uses the module name here, as in `rmmod helloworld`.
+The recorded board accepts `rmmod helloworld.ko`. We see `helloworld bye` and an empty module list. For reference, standard kmod uses the module name here, as in `rmmod helloworld`.
 
 **Ubuntu host.** We inspect the compiled file with `modinfo`. It reports version `V1.0`, author `fashi`, license `GPL` and vermagic `4.19.206 SMP mod_unload aarch64`. These fields describe the file. Only the board’s runtime checks tell us whether the module is loaded there.
 
