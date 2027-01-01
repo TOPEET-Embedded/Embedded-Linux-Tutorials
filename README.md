@@ -43,11 +43,13 @@ Laura and Roger trace how chip vendors and board makers adapt upstream Linux ker
 - [01:42 A tour of 20 directories](https://youtu.be/WNLuKliIWzU?t=102)
 - [03:32 Checking your board’s source](https://youtu.be/WNLuKliIWzU?t=212)
 
+[Read-only directory exercise from the earlier edition](ep03/inspect_kernel_tree.py) checks the source tree layout only. It does not validate your BSP. Some kernel trees omit `firmware/`. Exit code `1` means at least one listed directory is missing and does not prove the package is faulty.
+
 ## EP04 — No main()? How Does Linux Know What to Call?
 
 [Watch EP04 on YouTube](https://youtu.be/Dshcs1igmMg) · [EP04 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep04)
 
-In this illustrated editor walkthrough, we write `helloworld.c` and use `module_init` and `module_exit` to register our initialization and cleanup functions. We trace both callbacks and predict the two kernel log messages. We do not build, insert, remove or test the module on hardware here. We’ll build it in the next lesson.
+In this illustrated editor walkthrough, we write `helloworld.c` and use `module_init` and `module_exit` to register our initialization and cleanup functions. We trace both callbacks and predict the two kernel log messages. We do not build, insert, remove or test the module on hardware here. Next, we compare built-in drivers with loadable modules in EP05. EP06 explains the Makefile before our RK3568 host-side build in EP07.
 
 - [00:00 Write helloworld.c and trace both messages](https://youtu.be/Dshcs1igmMg?t=0)
 - [00:11 Create the folder and helloworld.c](https://youtu.be/Dshcs1igmMg?t=11)
