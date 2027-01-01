@@ -130,6 +130,28 @@ The historical 4412 example supplies a default toolchain prefix for `arm`. The s
 - [03:12 Choose suitable values](https://youtu.be/92NW_Y2o6sg?t=192)
 - [03:49 Quick check and recap](https://youtu.be/92NW_Y2o6sg?t=229)
 
+## EP09 — How Do You Load, Inspect and Remove Linux Kernel Modules?
+
+[Watch EP09 on YouTube](https://youtu.be/TkvDl7rcVvM) · [EP09 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep09)
+
+How can we tell whether a module is loaded? Building a `.ko` file only gives us a file. We use `lsmod` or read `/proc/modules` to check the running kernel. `modinfo` shows module metadata and cannot confirm that the module is loaded.
+
+Suppose B depends on A. With `insmod`, we supply file paths and load A before B. For installed modules, `modprobe B` uses the module name and dependency information to load required modules. When unloading is supported and the modules are no longer in use, we remove B before A with `rmmod B` and then `rmmod A`. Both removal commands take module names.
+
+We walk through these examples without running the commands, compiling or loading modules, or testing on a board.
+
+- [00:00 Built does not mean loaded](https://youtu.be/TkvDl7rcVvM?t=0)
+- [00:17 Loadable module essentials](https://youtu.be/TkvDl7rcVvM?t=17)
+- [00:32 insmod versus modprobe](https://youtu.be/TkvDl7rcVvM?t=32)
+- [01:22 Module dependencies](https://youtu.be/TkvDl7rcVvM?t=82)
+- [02:09 Installed-module syntax](https://youtu.be/TkvDl7rcVvM?t=129)
+- [02:27 Unload with rmmod](https://youtu.be/TkvDl7rcVvM?t=147)
+- [02:59 Check loading with lsmod](https://youtu.be/TkvDl7rcVvM?t=179)
+- [03:30 Read /proc/modules](https://youtu.be/TkvDl7rcVvM?t=210)
+- [03:45 Inspect metadata with modinfo](https://youtu.be/TkvDl7rcVvM?t=225)
+- [04:34 Review the command choices](https://youtu.be/TkvDl7rcVvM?t=274)
+- [04:56 Next: real module operations](https://youtu.be/TkvDl7rcVvM?t=296)
+
 ## Earlier edition (archived)
 
 Episodes 1–13 of the earlier edition are unlisted. The study guides, exercises and direct video links below remain available for reference.
