@@ -34,91 +34,101 @@ Laura and Roger compare separate 8051 and STM32 bare-metal examples with Linux d
 - [01:49 Linux driver frameworks](https://youtu.be/oR8x3Y776bk?t=109)
 - [03:17 Three device groups](https://youtu.be/oR8x3Y776bk?t=197)
 
-## EP03 — Which Linux Kernel Source Should I Use for My Board?
+<a name="ep03--which-linux-kernel-source-should-i-use-for-my-board"></a>
 
-[Watch EP03 on YouTube](https://youtu.be/WNLuKliIWzU) · [EP03 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep03)
+## EP03 — Introduction to the Linux Kernel Source Code
+
+[Watch EP03 on YouTube](https://youtu.be/8bMqBy1QpFQ) · [EP03 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep03)
 
 Laura and Roger trace how chip vendors and board makers adapt upstream Linux kernel source. They explain how to find the source that matches your board and where to look for driver code. The animated directory listing uses linux-5.10.122 as a classroom example. The lesson shows no live commands or board tests.
 
-- [00:00 Choosing the right kernel source](https://youtu.be/WNLuKliIWzU?t=0)
-- [00:30 From chip vendor to board](https://youtu.be/WNLuKliIWzU?t=30)
-- [01:07 Reading the source tree](https://youtu.be/WNLuKliIWzU?t=67)
-- [01:42 A tour of 20 directories](https://youtu.be/WNLuKliIWzU?t=102)
-- [03:32 Checking your board’s source](https://youtu.be/WNLuKliIWzU?t=212)
+- [00:00 Lesson overview and Linux Kernel Archives](https://youtu.be/8bMqBy1QpFQ?t=0)
+- [00:26 Choose the board kernel](https://youtu.be/8bMqBy1QpFQ?t=26)
+- [01:03 Kernel source tree](https://youtu.be/8bMqBy1QpFQ?t=63)
+- [01:38 Explore key directories](https://youtu.be/8bMqBy1QpFQ?t=98)
+- [03:28 Directory summary and recap](https://youtu.be/8bMqBy1QpFQ?t=208)
 
 [Read-only directory exercise from the earlier edition](ep03/inspect_kernel_tree.py) checks the source tree layout only. It does not validate your BSP. Some kernel trees omit `firmware/`. Exit code `1` means at least one listed directory is missing and does not prove the package is faulty.
 
-## EP04 — No main()? How Does Linux Know What to Call?
+<a name="ep04--no-main-how-does-linux-know-what-to-call"></a>
 
-[Watch EP04 on YouTube](https://youtu.be/Dshcs1igmMg) · [EP04 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep04)
+## EP04 — Writing Your First Linux Driver: Hello World
+
+[Watch EP04 on YouTube](https://youtu.be/rP27M3u2IYc) · [EP04 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep04)
 
 In this illustrated editor walkthrough, we write `helloworld.c` and use `module_init` and `module_exit` to register our initialization and cleanup functions. We trace both callbacks and predict the two kernel log messages. We do not build, insert, remove or test the module on hardware here. Next, we compare built-in drivers with loadable modules in EP05. EP06 explains the Makefile before our RK3568 host-side build in EP07.
 
-- [00:00 Write helloworld.c and trace both messages](https://youtu.be/Dshcs1igmMg?t=0)
-- [00:11 Create the folder and helloworld.c](https://youtu.be/Dshcs1igmMg?t=11)
-- [00:35 Include the headers and check the editor warning](https://youtu.be/Dshcs1igmMg?t=35)
-- [01:12 Write the initialization function](https://youtu.be/Dshcs1igmMg?t=72)
-- [01:29 Return zero and use printk](https://youtu.be/Dshcs1igmMg?t=89)
-- [01:52 Match module_init to its function](https://youtu.be/Dshcs1igmMg?t=112)
-- [02:10 Write and register the cleanup function](https://youtu.be/Dshcs1igmMg?t=130)
-- [02:44 License, parameters and optional metadata](https://youtu.be/Dshcs1igmMg?t=164)
-- [03:21 Read the full code and check your understanding](https://youtu.be/Dshcs1igmMg?t=201)
-- [04:05 Trace both callbacks](https://youtu.be/Dshcs1igmMg?t=245)
-- [04:20 Try it yourself](https://youtu.be/Dshcs1igmMg?t=260)
+- [00:00 Lesson overview](https://youtu.be/rP27M3u2IYc?t=0)
+- [00:10 Create the source file](https://youtu.be/rP27M3u2IYc?t=10)
+- [00:34 Kernel headers](https://youtu.be/rP27M3u2IYc?t=34)
+- [00:49 Editor diagnostics](https://youtu.be/rP27M3u2IYc?t=49)
+- [01:11 Initialization callback](https://youtu.be/rP27M3u2IYc?t=71)
+- [01:28 Return and printk](https://youtu.be/rP27M3u2IYc?t=88)
+- [01:51 Registration](https://youtu.be/rP27M3u2IYc?t=111)
+- [02:09 Cleanup callback](https://youtu.be/rP27M3u2IYc?t=129)
+- [02:43 Module license](https://youtu.be/rP27M3u2IYc?t=163)
+- [03:01 Optional metadata](https://youtu.be/rP27M3u2IYc?t=181)
+- [03:20 Code review and quiz](https://youtu.be/rP27M3u2IYc?t=200)
+- [04:19 Practice](https://youtu.be/rP27M3u2IYc?t=259)
 
-## EP05 — Do You Have to Reflash the Entire Kernel?
+<a name="ep05--do-you-have-to-reflash-the-entire-kernel"></a>
 
-[Watch EP05 on YouTube](https://youtu.be/UflfgYHYSgo) · [EP05 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep05)
+## EP05 — How to Compile Linux Drivers
+
+[Watch EP05 on YouTube](https://youtu.be/chyZED31Xwc) · [EP05 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep05)
 
 We use Hello World to compare building a driver into the kernel image with building it as a separate `.ko` file. A compatible module can be loaded when the kernel supports modules (`CONFIG_MODULES=y`). Unloading also requires kernel support and a module that is no longer in use. We explain these choices without rebuilding or flashing the kernel, loading a module or testing on hardware.
 
-- [00:00 Choose the build path](https://youtu.be/UflfgYHYSgo?t=0)
-- [00:10 Three development contexts](https://youtu.be/UflfgYHYSgo?t=10)
-- [00:23 Kernel source tree](https://youtu.be/UflfgYHYSgo?t=23)
-- [00:36 Built-in driver](https://youtu.be/UflfgYHYSgo?t=36)
-- [01:04 Loadable kernel module](https://youtu.be/UflfgYHYSgo?t=64)
-- [01:21 Image size and startup work](https://youtu.be/UflfgYHYSgo?t=81)
-- [01:58 Separate .ko file](https://youtu.be/UflfgYHYSgo?t=118)
-- [02:12 Load and unload conditions](https://youtu.be/UflfgYHYSgo?t=132)
-- [02:33 Quick check](https://youtu.be/UflfgYHYSgo?t=153)
-- [02:55 Recap and next lesson](https://youtu.be/UflfgYHYSgo?t=175)
+- [00:00 Lesson overview: Three development contexts](https://youtu.be/chyZED31Xwc?t=0)
+- [00:21 Kernel source tree](https://youtu.be/chyZED31Xwc?t=21)
+- [00:34 Built-in driver](https://youtu.be/chyZED31Xwc?t=34)
+- [01:02 Loadable kernel module](https://youtu.be/chyZED31Xwc?t=62)
+- [01:19 Image size and startup work](https://youtu.be/chyZED31Xwc?t=79)
+- [01:56 Separate .ko file](https://youtu.be/chyZED31Xwc?t=116)
+- [02:10 Load and unload conditions](https://youtu.be/chyZED31Xwc?t=130)
+- [02:31 Quick check](https://youtu.be/chyZED31Xwc?t=151)
+- [02:53 Recap and next lesson](https://youtu.be/chyZED31Xwc?t=173)
 
-## EP06 — Why Isn't Your C Driver a Kernel Module Yet?
+<a name="ep06--why-isnt-your-c-driver-a-kernel-module-yet"></a>
 
-[Watch EP06 on YouTube](https://youtu.be/J_4utTidwfk) · [EP06 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep06)
+## EP06 — Compiling a Driver as a Kernel Module (Theory)
+
+[Watch EP06 on YouTube](https://youtu.be/ZEiDFHTFuHc) · [EP06 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep06)
 
 We read a reusable Makefile for an external kernel module. We trace how `obj-m` names the module target, how `KDIR` points to the prepared kernel tree and why a conditional assignment leaves an existing `PWD` unchanged. We walk through the build and clean recipes without running a build, loading a module or testing on a board.
 
-- [00:00 Why isn’t it a kernel module yet?](https://youtu.be/J_4utTidwfk?t=0)
-- [00:26 Read the reusable Makefile](https://youtu.be/J_4utTidwfk?t=26)
-- [00:52 The single-source build mechanism](https://youtu.be/J_4utTidwfk?t=52)
-- [01:09 obj-m and append assignment](https://youtu.be/J_4utTidwfk?t=69)
-- [01:34 KDIR and the prepared kernel tree](https://youtu.be/J_4utTidwfk?t=94)
-- [02:34 PWD is conditional](https://youtu.be/J_4utTidwfk?t=154)
-- [03:18 The build command in three pieces](https://youtu.be/J_4utTidwfk?t=198)
-- [04:48 Understand the clean recipe](https://youtu.be/J_4utTidwfk?t=288)
-- [05:21 Select build or clean](https://youtu.be/J_4utTidwfk?t=321)
-- [05:38 Final source and board change challenge](https://youtu.be/J_4utTidwfk?t=338)
-- [06:12 Next: RK3568 host-side build](https://youtu.be/J_4utTidwfk?t=372)
+- [00:00 Lesson overview: Why renaming cannot create a module](https://youtu.be/ZEiDFHTFuHc?t=0)
+- [00:21 Read the reusable Makefile](https://youtu.be/ZEiDFHTFuHc?t=21)
+- [00:47 The single-source build mechanism](https://youtu.be/ZEiDFHTFuHc?t=47)
+- [01:04 obj-m and append assignment](https://youtu.be/ZEiDFHTFuHc?t=64)
+- [01:29 KDIR and the prepared kernel tree](https://youtu.be/ZEiDFHTFuHc?t=89)
+- [02:29 PWD is conditional](https://youtu.be/ZEiDFHTFuHc?t=149)
+- [03:13 The build command in three pieces](https://youtu.be/ZEiDFHTFuHc?t=193)
+- [04:43 Understand the clean recipe](https://youtu.be/ZEiDFHTFuHc?t=283)
+- [05:16 Select build or clean](https://youtu.be/ZEiDFHTFuHc?t=316)
+- [05:33 Final source and board change challenge](https://youtu.be/ZEiDFHTFuHc?t=333)
+- [06:07 Next: RK3568 host-side build](https://youtu.be/ZEiDFHTFuHc?t=367)
 
-## EP07 — How to Build a Kernel Module for RK3568
+<a name="ep07--how-to-build-a-kernel-module-for-rk3568"></a>
 
-[Watch EP07 on YouTube](https://youtu.be/o11Aq-nw5Lk) · [EP07 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep07) · [Course playlist](https://www.youtube.com/playlist?list=PLRlhV8SeHHNM)
+## EP07 — Cross-Compiling a Kernel Module for RK3568 (Hands-On)
+
+[Watch EP07 on YouTube](https://youtu.be/pZWUA_51a0A) · [EP07 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep07) · [Course playlist](https://www.youtube.com/playlist?list=PLRlhV8SeHHNM)
 
 We recreate our recorded Ubuntu 18.04 host session in English. We adapt the Makefile template to match `helloworld.c` with `obj-m += helloworld.o`. On our host, `KDIR` points to `/home/topeet/work/linux_rk/rk356x_linux/kernel`. Use the matching prepared kernel tree on your own system.
 
 We use one terminal to locate the toolchain. In the driver terminal, we run `export ARCH=arm64` and set `CROSS_COMPILE` with `export` before running `make`. Exports in one terminal do not update another open shell. Follow `CC`, `MODPOST` and `LD` to `helloworld.ko`, then compare the output of `ls` after `make clean` and after rebuilding with `make`. We stop at the host build without loading the module on the board or running a new hardware test.
 
-- [00:00 Can we build a real kernel module?](https://youtu.be/o11Aq-nw5Lk?t=0)
-- [00:29 Create and edit Makefile](https://youtu.be/o11Aq-nw5Lk?t=29)
-- [01:40 Match module object and source](https://youtu.be/o11Aq-nw5Lk?t=100)
-- [02:07 Find the real kernel build tree](https://youtu.be/o11Aq-nw5Lk?t=127)
-- [02:58 Set architecture and toolchain](https://youtu.be/o11Aq-nw5Lk?t=178)
-- [03:43 Which terminal gets export?](https://youtu.be/o11Aq-nw5Lk?t=223)
-- [05:01 Build: -C and M, CC, MODPOST, LD](https://youtu.be/o11Aq-nw5Lk?t=301)
-- [05:21 Check the actual .ko output](https://youtu.be/o11Aq-nw5Lk?t=321)
-- [05:36 Clean and rebuild](https://youtu.be/o11Aq-nw5Lk?t=336)
-- [06:11 Five-step review](https://youtu.be/o11Aq-nw5Lk?t=371)
+- [00:00 Lesson overview](https://youtu.be/pZWUA_51a0A?t=0)
+- [00:16 Create and edit Makefile](https://youtu.be/pZWUA_51a0A?t=16)
+- [01:26 Match module object and source](https://youtu.be/pZWUA_51a0A?t=86)
+- [01:53 Find the real kernel build tree](https://youtu.be/pZWUA_51a0A?t=113)
+- [02:44 Set architecture and toolchain](https://youtu.be/pZWUA_51a0A?t=164)
+- [03:29 Which terminal gets export?](https://youtu.be/pZWUA_51a0A?t=209)
+- [04:47 Build: -C and M, CC, MODPOST, LD](https://youtu.be/pZWUA_51a0A?t=287)
+- [05:07 Check actual .ko output](https://youtu.be/pZWUA_51a0A?t=307)
+- [05:22 Clean and rebuild](https://youtu.be/pZWUA_51a0A?t=322)
+- [05:57 Five-step review](https://youtu.be/pZWUA_51a0A?t=357)
 
 ## EP08 — Why Can make Work Without Setting ARCH and CROSS_COMPILE?
 
