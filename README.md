@@ -21,16 +21,18 @@ Laura and Roger explain how C and basic hardware knowledge help you get started,
 - [04:00 Study plan](https://youtu.be/kqr0ddnhxrw?t=240)
 - [04:57 RK3568 and ULL](https://youtu.be/kqr0ddnhxrw?t=297)
 
-## EP02 — Why Does Linux Need Device Drivers?
+<a name="ep02--why-does-linux-need-device-drivers"></a>
 
-[Watch EP02 on YouTube](https://youtu.be/70R-Qchrfgg) · [EP02 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep02)
+## EP02 — What Is a Linux Device Driver?
+
+[Watch EP02 on YouTube](https://youtu.be/oR8x3Y776bk) · [EP02 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep02)
 
 Laura and Roger compare separate 8051 and STM32 bare-metal examples with Linux driver frameworks. They trace four software layers and explain how character, block and network devices differ. The iTOP-RK3568 Ethernet port illustrates how a network device sends and receives packets.
 
-- [00:00 What does a driver do?](https://youtu.be/70R-Qchrfgg?t=0)
-- [00:25 Bare-metal examples](https://youtu.be/70R-Qchrfgg?t=25)
-- [01:57 Linux driver frameworks](https://youtu.be/70R-Qchrfgg?t=117)
-- [03:25 Three device groups](https://youtu.be/70R-Qchrfgg?t=205)
+- [00:00 Lesson overview: The driver bridges software and hardware](https://youtu.be/oR8x3Y776bk?t=0)
+- [00:17 Bare-metal examples](https://youtu.be/oR8x3Y776bk?t=17)
+- [01:49 Linux driver frameworks](https://youtu.be/oR8x3Y776bk?t=109)
+- [03:17 Three device groups](https://youtu.be/oR8x3Y776bk?t=197)
 
 ## EP03 — Which Linux Kernel Source Should I Use for My Board?
 
