@@ -146,9 +146,11 @@ The historical 4412 example supplies a default toolchain prefix for `arm`. The s
 - [02:46 Choose suitable values](https://youtu.be/sj61oSmvMBU?t=166)
 - [03:23 Quick check and recap](https://youtu.be/sj61oSmvMBU?t=203)
 
-## EP09 — How Do You Load, Inspect and Remove Linux Kernel Modules?
+<a name="ep09--how-do-you-load-inspect-and-remove-linux-kernel-modules"></a>
 
-[Watch EP09 on YouTube](https://youtu.be/TkvDl7rcVvM) · [EP09 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep09)
+## EP09 — Linux Kernel Module Loading Commands (Theory)
+
+[Watch EP09 on YouTube](https://youtu.be/Of9ZR_acndE) · [EP09 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep09)
 
 How can we tell whether a module is loaded? Building a `.ko` file only gives us a file. We use `lsmod` or read `/proc/modules` to check the running kernel. `modinfo` shows module metadata and cannot confirm that the module is loaded.
 
@@ -156,21 +158,22 @@ Suppose B depends on A. With `insmod`, we supply file paths and load A before B.
 
 We walk through these examples without running the commands, compiling or loading modules, or testing on a board.
 
-- [00:00 Built does not mean loaded](https://youtu.be/TkvDl7rcVvM?t=0)
-- [00:17 Loadable module essentials](https://youtu.be/TkvDl7rcVvM?t=17)
-- [00:32 insmod versus modprobe](https://youtu.be/TkvDl7rcVvM?t=32)
-- [01:22 Module dependencies](https://youtu.be/TkvDl7rcVvM?t=82)
-- [02:09 Installed-module syntax](https://youtu.be/TkvDl7rcVvM?t=129)
-- [02:27 Unload with rmmod](https://youtu.be/TkvDl7rcVvM?t=147)
-- [02:59 Check loading with lsmod](https://youtu.be/TkvDl7rcVvM?t=179)
-- [03:30 Read /proc/modules](https://youtu.be/TkvDl7rcVvM?t=210)
-- [03:45 Inspect metadata with modinfo](https://youtu.be/TkvDl7rcVvM?t=225)
-- [04:34 Review the command choices](https://youtu.be/TkvDl7rcVvM?t=274)
-- [04:56 Next: real module operations](https://youtu.be/TkvDl7rcVvM?t=296)
+- [00:00 Linux kernel module loading commands: essentials](https://youtu.be/Of9ZR_acndE?t=0)
+- [00:24 insmod versus modprobe](https://youtu.be/Of9ZR_acndE?t=24)
+- [01:14 Module dependencies](https://youtu.be/Of9ZR_acndE?t=74)
+- [02:01 Installed-module syntax](https://youtu.be/Of9ZR_acndE?t=121)
+- [02:19 Unload with rmmod](https://youtu.be/Of9ZR_acndE?t=139)
+- [02:51 Check loading with lsmod](https://youtu.be/Of9ZR_acndE?t=171)
+- [03:22 Read /proc/modules](https://youtu.be/Of9ZR_acndE?t=202)
+- [03:37 Inspect metadata with modinfo](https://youtu.be/Of9ZR_acndE?t=217)
+- [04:26 Review the command choices](https://youtu.be/Of9ZR_acndE?t=266)
+- [04:48 Next: real module operations](https://youtu.be/Of9ZR_acndE?t=288)
 
-## EP10 — How Do You Know Your Linux Kernel Module Really Loaded?
+<a name="ep10--how-do-you-know-your-linux-kernel-module-really-loaded"></a>
 
-[Watch EP10 on YouTube](https://youtu.be/sRD4VRU4uNo) · [EP10 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep10)
+## EP10 — RK3568 Kernel Module Loading Lab
+
+[Watch EP10 on YouTube](https://youtu.be/_66ZRzOF6fk) · [EP10 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep10)
 
 **RK3568 board.** We follow the recorded Buildroot serial console with a known-safe teaching module built for the board’s running kernel and architecture. After `insmod helloworld.ko`, `lsmod` lists `helloworld` with size `16384` and a use count of `0`. A zero count does not mean the module is absent. We confirm its state is `Live` in `/proc/modules`.
 
@@ -178,21 +181,21 @@ The recorded board accepts `rmmod helloworld.ko`. We see `helloworld bye` and an
 
 **Ubuntu host.** We inspect the compiled file with `modinfo`. It reports version `V1.0`, author `fashi`, license `GPL` and vermagic `4.19.206 SMP mod_unload aarch64`. These fields describe the file. Only the board’s runtime checks tell us whether the module is loaded there.
 
-- [00:00 Three clues of real loading](https://youtu.be/sRD4VRU4uNo?t=0)
-- [00:18 Prepare an RK3568 lab](https://youtu.be/sRD4VRU4uNo?t=18)
-- [00:39 Find and transfer the compiled module](https://youtu.be/sRD4VRU4uNo?t=39)
-- [01:02 Recognize the board serial prompt](https://youtu.be/sRD4VRU4uNo?t=62)
-- [01:19 Insert the kernel module](https://youtu.be/sRD4VRU4uNo?t=79)
-- [01:39 Follow module_init and printk](https://youtu.be/sRD4VRU4uNo?t=99)
-- [02:02 Verify with lsmod](https://youtu.be/sRD4VRU4uNo?t=122)
-- [02:19 Read /proc/modules](https://youtu.be/sRD4VRU4uNo?t=139)
-- [02:39 Predict removal](https://youtu.be/sRD4VRU4uNo?t=159)
-- [02:58 Follow module_exit](https://youtu.be/sRD4VRU4uNo?t=178)
-- [03:14 Verify removal](https://youtu.be/sRD4VRU4uNo?t=194)
-- [03:29 Inspect metadata on the Ubuntu host](https://youtu.be/sRD4VRU4uNo?t=209)
-- [03:48 Read module information](https://youtu.be/sRD4VRU4uNo?t=228)
-- [04:09 Match the running kernel](https://youtu.be/sRD4VRU4uNo?t=249)
-- [04:29 Practice checklist](https://youtu.be/sRD4VRU4uNo?t=269)
+- [00:00 RK3568 Kernel Module Loading Lab](https://youtu.be/_66ZRzOF6fk?t=0)
+- [00:15 Prepare an RK3568 lab](https://youtu.be/_66ZRzOF6fk?t=15)
+- [00:36 Find and transfer the compiled module](https://youtu.be/_66ZRzOF6fk?t=36)
+- [00:59 Recognize the board serial prompt](https://youtu.be/_66ZRzOF6fk?t=59)
+- [01:16 Insert the kernel module](https://youtu.be/_66ZRzOF6fk?t=76)
+- [01:36 Follow module_init and printk](https://youtu.be/_66ZRzOF6fk?t=96)
+- [01:59 Verify with lsmod](https://youtu.be/_66ZRzOF6fk?t=119)
+- [02:16 Read /proc/modules](https://youtu.be/_66ZRzOF6fk?t=136)
+- [02:36 Predict removal](https://youtu.be/_66ZRzOF6fk?t=156)
+- [02:55 Follow module_exit](https://youtu.be/_66ZRzOF6fk?t=175)
+- [03:12 Verify removal](https://youtu.be/_66ZRzOF6fk?t=192)
+- [03:26 Inspect metadata on the Ubuntu host](https://youtu.be/_66ZRzOF6fk?t=206)
+- [03:45 Read module information](https://youtu.be/_66ZRzOF6fk?t=225)
+- [04:07 Match the running kernel](https://youtu.be/_66ZRzOF6fk?t=247)
+- [04:26 Practice checklist](https://youtu.be/_66ZRzOF6fk?t=266)
 
 ## EP11 — Built-in or Module? How to Read make menuconfig
 
