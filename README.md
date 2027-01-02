@@ -8,17 +8,18 @@ Follow a request from an application to an LED to see how a Linux driver connect
 
 <a name="ep01--can-you-learn-linux-drivers-without-microcontroller-experience"></a>
 
-## EP01 — What Skills Do You Need to Learn Embedded Linux Drivers?
+<a name="ep01--what-skills-do-you-need-to-learn-embedded-linux-drivers"></a>
 
-[Watch EP01 on YouTube](https://youtu.be/rbJWLq7jlA4) · [EP01 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep01)
+## EP01 — Basic Requirements for Learning Linux Driver Development
+
+[Watch EP01 on YouTube](https://youtu.be/kqr0ddnhxrw) · [EP01 course resources](https://www.topeet.com/pages/linux-driver-development-learn#current-ep01)
 
 Laura and Roger explain how C and basic hardware knowledge help you get started, then compare the RK3568 and ULL boards in terms of budget and project needs.
 
-- [00:00 Getting started](https://youtu.be/rbJWLq7jlA4?t=0)
-- [00:19 Skills and study habits](https://youtu.be/rbJWLq7jlA4?t=19)
-- [01:50 Choosing a development board](https://youtu.be/rbJWLq7jlA4?t=110)
-- [04:12 Study plan](https://youtu.be/rbJWLq7jlA4?t=252)
-- [05:09 RK3568 and ULL](https://youtu.be/rbJWLq7jlA4?t=309)
+- [00:00 Lesson overview, skills and study habits](https://youtu.be/kqr0ddnhxrw?t=0)
+- [01:38 Choosing a development board](https://youtu.be/kqr0ddnhxrw?t=98)
+- [04:00 Study plan](https://youtu.be/kqr0ddnhxrw?t=240)
+- [04:57 RK3568 and ULL](https://youtu.be/kqr0ddnhxrw?t=297)
 
 ## EP02 — Why Does Linux Need Device Drivers?
 
